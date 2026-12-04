@@ -3,9 +3,8 @@
 ## Nombre completo
 Michael Steven Cardenas Ruiz
 
-| Proyecto | Descripción |
-|----------|-------------|
-| prueba-final | Repositorio para la prueba práctica individual |
+## Mesa
+3
 
 ## Nombre del proyecto
-prueba-final
+nature earth
